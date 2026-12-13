@@ -1,1 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 22px;
+    background: #eceef3;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #222;
+  }
+  h1 {
+    font-size: 34px;
+    font-weight: 500;
+    margin: 0 0 18px;
+  }
+  .banner {
+    background: #00bff3;
+    color: #fff;
+    padding: 18px 24px;
+    border-radius: 5px;
+    font-size: 19px;
+    margin-bottom: 34px;
+  }
+  .banner b { font-weight: 700; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 18px;
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 14px 12px;
+    text-align: left;
+    vertical-align: middle;
+  }
+  th {
+    background: #f4f4f4;
+    color: #555;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+  }
+  td.grade, td.code { text-align: center; }
+  tbody tr:nth-child(odd) td { background: #f9f9f9; }
+  tbody tr:nth-child(even) td { background: #fff; }
+  .comment {
+    margin-top: 48px;
+    font-size: 19px;
+  }
+  .comment b { font-weight: 700; }
+  @media (max-width: 480px) {
+    table { font-size: 15px; }
+    th, td { padding: 10px 6px; }
+    h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+  <h1>Results</h1>
 
+  <div class="banner">2025 Results For 2<sup>nd</sup> Year of Study</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Year</th>
+        <th>Course Code</th>
+        <th>Course Name</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>2025</td><td class="code">BEC 210</td><td>Intermediate Microeconomics</td><td class="grade">B</td></tr>
+      <tr><td>2025</td><td class="code">BEC 220</td><td>Intermediate Macroeconomics</td><td class="grade">C</td></tr>
+      <tr><td>2025</td><td class="code">BEC 230</td><td>History of Economic Thought</td><td class="grade">B+</td></tr>
+      <tr><td>2025</td><td class="code">BEC 240</td><td>Introduction To Data Processing</td><td class="grade">D+</td></tr>
+      <tr><td>2025</td><td class="code">BEC 242</td><td>Statistics</td><td class="grade">D+</td></tr>
+      <tr><td>2025</td><td class="code">BEC 244</td><td>Mathematics for Economics</td><td class="grade">C</td></tr>
+    </tbody>
+  </table>
+
+  <p class="comment"><b>Comment:</b> PROCEED AND REPEAT BEC240, BEC242</p>
+</body>
+</html>
